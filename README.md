@@ -1,8 +1,8 @@
 # Exact Set Cover Benchmark (Python)
 
-![make.fun](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)
-![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/lixiong8703/setcover-a-dec25/rank.svg)
-![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/lixiong8703/setcover-a-dec25/reward.svg)
+[![make.fun](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/lixiong8703/setcover-a-dec25/rank.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/lixiong8703/setcover-a-dec25/reward.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
 Entry for the make.fun exact set cover benchmark: given a batch of set
 cover instances (universe up to 40 elements, up to 64 subsets each),
